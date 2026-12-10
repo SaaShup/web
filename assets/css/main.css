@@ -1432,3 +1432,12 @@ textarea.form-control {
   .nbar .navbar-nav .nav-link { padding-left: 7px; padding-right: 7px; }
   .nbar .nav-actions { margin-left: 16px; }
 }
+
+/* Nav: "Check if your app fits" is a small outline button on one line, same height as Login (desktop only, 10 Dec) */
+@media (min-width: 992px) {
+  .nbar .nav-check,
+  .nbar .nav-contact { min-height: 40px; border-radius: 12px; font-size: 15px; line-height: 1; white-space: nowrap; flex: none; }
+  .nbar .nav-check { padding: 0 14px; margin-right: 8px; font-weight: 700; background: transparent; border: 1px solid rgba(36, 107, 254, 0.35); }
+  .nbar .nav-check:hover { background: var(--button-soft); border-color: var(--primary); }
+  .nbar .nav-contact { padding: 0 18px; font-weight: 700; }
+}
