@@ -15,8 +15,9 @@
 <nav class="navbar navbar-expand-lg fixed-top nbar">
   <div class="container-fluid">
     {{ $logoSaashup := resources.Get "images/saashup_logo.svg" }}
+    {{ $logoSaashupDark := resources.Get "images/saashup_logo_dark.svg" }}
     <a class="navbar-brand" href="{{ "/" | absLangURL }}">
-      <span class="brand-mark"><img src="{{ $logoSaashup.RelPermalink }}" alt="saashup logo saas next solution engine"></span>
+      <span class="brand-mark"><img class="logo-light" src="{{ $logoSaashup.RelPermalink }}" alt="saashup logo saas next solution engine"><img class="logo-dark" src="{{ $logoSaashupDark.RelPermalink }}" alt="" aria-hidden="true"></span>
       <span class="brand-copy">
         <span class="brand-name">SaaShup</span>
         <span class="brand-tagline">SaaS engine</span>
