@@ -37,7 +37,7 @@
 .v4p .form-range,.v4p input[type=range]{accent-color:var(--acc);background:transparent;border:0;padding:0;border-radius:0;font:inherit}
 
 /* Buttons: primary like the homepage, outline and soft variants kept */
-.v4p .btn{border-radius:10px;font:600 15px var(--body);padding:12px 18px}
+.v4p .btn{border-radius:10px;font:500 15px var(--body);padding:12px 18px}
 .v4p .btn-lg{padding:14px 22px;font-size:16px}
 .v4p .btn-outline-primary{background:transparent!important;color:var(--acc)!important;border:1px solid var(--acc)!important;box-shadow:none!important}
 .v4p .btn-outline-primary:hover,.v4p .btn-outline-primary.btn-primary{background:var(--acc)!important;color:#fff!important;opacity:1}
@@ -61,7 +61,7 @@
 .v4p.login-shell{display:grid;place-items:center;padding:150px 16px 96px}
 .v4p .login-card{width:min(560px,100%);padding:44px 40px;position:relative;z-index:1}
 .v4p .login-card h1{font-size:clamp(36px,5vw,52px)}
-.v4p .login-button{border-radius:12px;font:600 16px var(--body)}
+.v4p .login-button{border-radius:12px;font:500 16px var(--body)}
 
 /* Catalog */
 .v4p .catalog-toolbar{padding:16px;margin-bottom:28px}
@@ -96,7 +96,7 @@ html[data-theme="dark"] .v4p .cta-band{background:linear-gradient(135deg,#12305a
 .v4p .login-card h1{font-size:clamp(34px,4vw,44px);margin:0 0 10px;line-height:1.1}
 .v4p .login-card .lead-text{margin:0 auto;max-width:34ch;font-size:17px;color:var(--muted)}
 .v4p .login-actions{margin-top:28px;gap:12px}
-.v4p .login-button{min-height:52px;font:600 15.5px var(--body)!important;border-radius:12px!important;box-shadow:none!important}
+.v4p .login-button{min-height:52px;font:500 15.5px var(--body)!important;border-radius:12px!important;box-shadow:none!important}
 .v4p .login-button-google{background:#fff!important;color:#1f2937!important;border:1px solid var(--line)!important}
 .v4p .login-button-google i{color:#4285f4}
 .v4p .login-button-google:hover{border-color:#4285f4!important;background:#f7faff!important}
