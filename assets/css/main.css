@@ -1437,7 +1437,21 @@ textarea.form-control {
 @media (min-width: 992px) {
   .nbar .nav-check,
   .nbar .nav-contact { min-height: 40px; border-radius: 12px; font-size: 15px; line-height: 1; white-space: nowrap; flex: none; }
-  .nbar .nav-check { padding: 0 14px; margin-right: 8px; font-weight: 700; background: transparent; border: 1px solid rgba(36, 107, 254, 0.35); }
+  .nbar .nav-check { padding: 0 14px; margin-right: 8px; background: transparent; border: 1px solid rgba(36, 107, 254, 0.35); }
   .nbar .nav-check:hover { background: var(--button-soft); border-color: var(--primary); }
-  .nbar .nav-contact { padding: 0 18px; font-weight: 700; }
+  .nbar .nav-contact { padding: 0 18px; }
 }
+
+/* Nav: regular weight for menu items and buttons; the logo stays bold (11 Dec) */
+.nbar .nav-link,
+.nbar .nav-icon-btn,
+.nbar .language-menu a,
+.nbar .nav-check,
+.nbar .nav-contact { font-weight: 500; }
+
+/* Dark theme: logo with light "SAASHUP" lettering, and a dark top bar on the login page (11 Dec) */
+.brand-mark .logo-dark { display: none; }
+html[data-theme="dark"] .brand-mark .logo-light { display: none; }
+html[data-theme="dark"] .brand-mark .logo-dark { display: inline-block; }
+html[data-theme="dark"] .login-page .navbar,
+html[data-theme="dark"] .login-page .nbar { background: var(--panel-soft) !important; }

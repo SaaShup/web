@@ -15,7 +15,7 @@
 .v4 .btn:hover{opacity:.86}
 .v4 .btn.small{padding:9px 14px;font-size:12px}
 .v4 .ghost{font:500 15px var(--body);text-decoration:none;color:var(--text)}
-.v4 .v4-hero{padding:52px 24px 26px;text-align:center}
+.v4 .v4-hero{padding:84px 24px 26px;text-align:center}
 .v4 .v4-hero h1{font-size:clamp(40px,7vw,78px);line-height:1.04;letter-spacing:var(--hls);margin:0 auto 18px;max-width:13em;font-weight:500;font-family:var(--head);text-transform:var(--hcase);min-height:1.1em}
 .v4 .v4-hero p{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:32em;margin:0 auto 28px}
 .v4 .cta{display:flex;gap:26px;justify-content:center;align-items:center;flex-wrap:wrap}
@@ -91,7 +91,7 @@
 .v4 main,.v4 footer{position:relative;z-index:1}
 .v4 .fx{position:absolute;top:0;left:0;right:0;height:1000px;overflow:hidden;pointer-events:none;z-index:0}
 .v4 .fx i{position:absolute;border-radius:50%;filter:blur(90px);opacity:0;transition:opacity .6s}
-.v4 .fx .b1{width:640px;height:520px;left:-120px;top:-160px;background:rgba(9,121,230,.42);animation:v4-f1 16s ease-in-out infinite alternate}
+.v4 .fx .b1{width:640px;height:520px;left:-200px;top:40px;background:rgba(9,121,230,.16);animation:v4-f1 16s ease-in-out infinite alternate}
 .v4 .fx .b2{width:560px;height:480px;right:-140px;top:-60px;background:rgba(111,178,243,.40);animation:v4-f2 19s ease-in-out infinite alternate}
 .v4 .fx .b3{width:520px;height:420px;left:38%;top:220px;background:rgba(34,211,238,.26);animation:v4-f3 22s ease-in-out infinite alternate}
 @keyframes v4-f1{to{transform:translate(260px,140px) scale(1.15)}}
