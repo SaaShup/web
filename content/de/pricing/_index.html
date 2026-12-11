@@ -20,7 +20,7 @@ navSeleted : 'pricing'
         <p class="eyebrow">Hier starten</p>
         <h3>IRON</h3>
         <div class="price">0&nbsp;€<small class="text-muted">/Monat</small></div>
-        <p class="price-sub"><b>+ 5&nbsp;€</b> pro Kundenkopie und Monat</p>
+        <p class="price-sub"><strong class="iron-free">Die ersten 5 Instanzen kostenlos</strong><br>Danach <b>5&nbsp;€</b> pro zusätzlicher Instanz und Monat</p>
         <p>Bringen Sie Ihre App online und begrüßen Sie Ihre ersten Kunden.</p>
         <a href="/de-de/login/" class="btn btn-primary" id="signup-iron">Mit Iron starten</a>
       </div>
@@ -54,10 +54,11 @@ navSeleted : 'pricing'
         </div>
       </div>
       <div class="calculator-result">
+        <p id="iron-free-note"><strong>Die ersten 5 Instanzen kostenlos; 5 € pro Monat und zusätzlicher Instanz.</strong></p>
         <p class="eyebrow">Sie zahlen</p>
-        <div class="price"><span id="pricing-value" class="text-primary">50.00</span>€</div>
+        <div class="price"><span id="pricing-value" class="text-primary">25.00</span>€</div>
         <p>pro Monat, zzgl. Steuern</p>
-        <p><span id="pricing-unit" class="fw-bold">5.00</span>€ pro Kopie</p>
+        <p><span id="pricing-unit" class="fw-bold">2.50</span>€ pro Kopie</p>
       </div>
     </div>
   </section>
@@ -66,14 +67,14 @@ navSeleted : 'pricing'
     <div class="section-heading">
       <p class="eyebrow">Support &amp; Betreuung</p>
       <h2>Schnellerer Support, Beratung oder eine eigene Engine?</h2>
-      <p class="section-copy">Fügen Sie einen Betreuungsplan ab 10&nbsp;€/Monat hinzu. Preise pro Monat, zzgl. Steuern.</p>
+      <p class="section-copy">Fügen Sie einen Betreuungsplan ab 39&nbsp;€/Monat hinzu. Preise pro Monat, zzgl. Steuern.</p>
     </div>
     <div class="pricing-grid care-grid">
       <article class="pricing-card">
         <p class="eyebrow">Am praktischsten</p>
         <h3>BRONZE</h3>
-        <div class="price">10&nbsp;€<small class="text-muted">/Monat</small></div>
-        <p class="price-sub">+ 1&nbsp;€ pro Kopie</p>
+        <div class="price">39&nbsp;€<small class="text-muted">/Monat</small></div>
+        <p class="price-sub">+ 1&nbsp;€ pro Kopie und Monat bei hohen Volumen</p>
         <p>Für Teams, die ihre ersten echten Kundendeployments vorbereiten.</p>
         <ul><li>Supportzeit 8h-20h</li><li>Support Montag bis Freitag</li><li>Chat-Antwort unter 30 Min.</li><li>30 Min. Beratung</li><li>Eigene Engine</li></ul>
         <button type="button" class="btn btn-outline-primary w-100" data-plan="bronze">Gesamtpreis ansehen</button>
@@ -81,8 +82,8 @@ navSeleted : 'pricing'
       <article class="pricing-card">
         <p class="eyebrow">Wachstum</p>
         <h3>SILVER</h3>
-        <div class="price">30&nbsp;€<small class="text-muted">/Monat</small></div>
-        <p class="price-sub">+ 2&nbsp;€ pro Kopie</p>
+        <div class="price">79&nbsp;€<small class="text-muted">/Monat</small></div>
+        <p class="price-sub">+ 2&nbsp;€ pro Kopie und Monat bei hohen Volumen</p>
         <p>Für produktive Workloads mit höheren Anforderungen an Verfügbarkeit.</p>
         <ul><li>Support rund um die Uhr</li><li>Support Montag bis Samstag</li><li>App-Support</li><li>Eigene Domain</li></ul>
         <button type="button" class="btn btn-outline-primary w-100" data-plan="silver">Gesamtpreis ansehen</button>
@@ -90,8 +91,8 @@ navSeleted : 'pricing'
       <article class="pricing-card">
         <p class="eyebrow">Höchste Betreuung</p>
         <h3>GOLD</h3>
-        <div class="price">90&nbsp;€<small class="text-muted">/Monat</small></div>
-        <p class="price-sub">+ 3&nbsp;€ pro Kopie</p>
+        <div class="price">119&nbsp;€<small class="text-muted">/Monat</small></div>
+        <p class="price-sub">+ 3&nbsp;€ pro Kopie und Monat bei hohen Volumen</p>
         <p>Für kritische SaaS-Angebote, die eine breitere Supportabdeckung brauchen.</p>
         <ul><li>Support rund um die Uhr</li><li>Support Montag bis Sonntag</li><li>Telefon-Antwort unter 5 Min.</li><li>120 Min. Beratung</li></ul>
         <button type="button" class="btn btn-outline-primary w-100" data-plan="gold">Gesamtpreis ansehen</button>
@@ -123,7 +124,7 @@ navSeleted : 'pricing'
           <tr><th scope="row">Speicher</th><td>1 GB</td><td>2 GB</td><td>5 GB</td><td>10 GB</td></tr>
           <tr><th scope="row">Dedizierte Engine <a href="#" id="help_engine"><i class="fas fa-question-circle"></i></a></th><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
           <tr><th scope="row">Anzahl Images</th><td>1</td><td>5</td><td>25</td><td>100</td></tr>
-          <tr><th scope="row">Anzahl Container</th><td>5</td><td>500</td><td>2500</td><td>Unbegrenzt</td></tr>
+          <tr><th scope="row">Anzahl Container</th><td>Unbegrenzt</td><td>500</td><td>2500</td><td>Unbegrenzt</td></tr>
           <tr><th scope="row">Private Registry <a href="#" id="help_registry"><i class="fas fa-question-circle"></i></a></th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
           <tr><th scope="row">Zahlung / Authentifizierung</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
           <tr><th scope="row">Eigene Domain</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>

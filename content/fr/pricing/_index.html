@@ -20,7 +20,7 @@ navSeleted : 'pricing'
         <p class="eyebrow">Commencez ici</p>
         <h3>IRON</h3>
         <div class="price">0&nbsp;€<small class="text-muted">/mois</small></div>
-        <p class="price-sub"><b>+ 5&nbsp;€</b> par copie client et par mois</p>
+        <p class="price-sub"><strong class="iron-free">5 premières instances gratuites</strong><br>Puis <b>5&nbsp;€</b> par instance supplémentaire et par mois</p>
         <p>Mettez votre app en ligne et accueillez vos premiers clients.</p>
         <a href="/fr-fr/login/" class="btn btn-primary" id="signup-iron">Commencer avec Iron</a>
       </div>
@@ -54,10 +54,11 @@ navSeleted : 'pricing'
         </div>
       </div>
       <div class="calculator-result">
+        <p id="iron-free-note"><strong>5 premières instances gratuites ; 5 € par mois et par instance supplémentaire.</strong></p>
         <p class="eyebrow">Vous payez</p>
-        <div class="price"><span id="pricing-value" class="text-primary">50.00</span>€</div>
+        <div class="price"><span id="pricing-value" class="text-primary">25.00</span>€</div>
         <p>par mois, hors taxes</p>
-        <p><span id="pricing-unit" class="fw-bold">5.00</span>€ par copie</p>
+        <p><span id="pricing-unit" class="fw-bold">2.50</span>€ par copie</p>
       </div>
     </div>
   </section>
@@ -66,14 +67,14 @@ navSeleted : 'pricing'
     <div class="section-heading">
       <p class="eyebrow">Support et accompagnement</p>
       <h2>Besoin d’un support plus rapide, de conseil ou d’un moteur dédié ?</h2>
-      <p class="section-copy">Ajoutez un plan d’accompagnement à partir de 10&nbsp;€/mois. Prix par mois, hors taxes.</p>
+      <p class="section-copy">Ajoutez un plan d’accompagnement à partir de 39&nbsp;€/mois. Prix par mois, hors taxes.</p>
     </div>
     <div class="pricing-grid care-grid">
       <article class="pricing-card">
         <p class="eyebrow">Le plus pratique</p>
         <h3>BRONZE</h3>
-        <div class="price">10&nbsp;€<small class="text-muted">/mois</small></div>
-        <p class="price-sub">+ 1&nbsp;€ par copie</p>
+        <div class="price">39&nbsp;€<small class="text-muted">/mois</small></div>
+        <p class="price-sub">+ 1&nbsp;€ par copie et par mois pour les volumes importants</p>
         <p>Pour les équipes qui préparent leurs premiers vrais déploiements clients.</p>
         <ul><li>Support de 8h à 20h</li><li>Support du lundi au vendredi</li><li>Réponse chat sous 30 min</li><li>30 min de conseil</li><li>Moteur dédié</li></ul>
         <button type="button" class="btn btn-outline-primary w-100" data-plan="bronze">Voir le total</button>
@@ -81,8 +82,8 @@ navSeleted : 'pricing'
       <article class="pricing-card">
         <p class="eyebrow">Croissance</p>
         <h3>SILVER</h3>
-        <div class="price">30&nbsp;€<small class="text-muted">/mois</small></div>
-        <p class="price-sub">+ 2&nbsp;€ par copie</p>
+        <div class="price">79&nbsp;€<small class="text-muted">/mois</small></div>
+        <p class="price-sub">+ 2&nbsp;€ par copie et par mois pour les volumes importants</p>
         <p>Pour les charges de production avec des besoins de disponibilité plus forts.</p>
         <ul><li>Support 24h/24</li><li>Support du lundi au samedi</li><li>Support applicatif</li><li>Domaine personnalisé</li></ul>
         <button type="button" class="btn btn-outline-primary w-100" data-plan="silver">Voir le total</button>
@@ -90,8 +91,8 @@ navSeleted : 'pricing'
       <article class="pricing-card">
         <p class="eyebrow">Accompagnement maximal</p>
         <h3>GOLD</h3>
-        <div class="price">90&nbsp;€<small class="text-muted">/mois</small></div>
-        <p class="price-sub">+ 3&nbsp;€ par copie</p>
+        <div class="price">119&nbsp;€<small class="text-muted">/mois</small></div>
+        <p class="price-sub">+ 3&nbsp;€ par copie et par mois pour les volumes importants</p>
         <p>Pour les offres SaaS critiques qui demandent une couverture support étendue.</p>
         <ul><li>Support 24h/24</li><li>Support du lundi au dimanche</li><li>Réponse téléphone sous 5 min</li><li>120 min de conseil</li></ul>
         <button type="button" class="btn btn-outline-primary w-100" data-plan="gold">Voir le total</button>
@@ -123,7 +124,7 @@ navSeleted : 'pricing'
           <tr><th scope="row">Stockage</th><td>1 GB</td><td>2 GB</td><td>5 GB</td><td>10 GB</td></tr>
           <tr><th scope="row">Moteur dédié <a href="#" id="help_engine"><i class="fas fa-question-circle"></i></a></th><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
           <tr><th scope="row">Nombre d’images</th><td>1</td><td>5</td><td>25</td><td>100</td></tr>
-          <tr><th scope="row">Nombre de conteneurs</th><td>5</td><td>500</td><td>2500</td><td>Illimité</td></tr>
+          <tr><th scope="row">Nombre de conteneurs</th><td>Illimité</td><td>500</td><td>2500</td><td>Illimité</td></tr>
           <tr><th scope="row">Registre privé <a href="#" id="help_registry"><i class="fas fa-question-circle"></i></a></th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
           <tr><th scope="row">Paiement / Authentification</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
           <tr><th scope="row">Domaine personnalisé</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>

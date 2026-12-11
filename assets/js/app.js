@@ -3,9 +3,9 @@ var planName = "#iron-btn";
 
 var tblPrices = {"eur":
                         {   "iron":{"fixed":0, "byInstance":5, "memory":0},
-                            "bronze":{"fixed":10, "byInstance":1, "memory":0.5},
-                            "silver":{"fixed":30, "byInstance":2, "memory":1},
-                            "gold":{"fixed":90, "byInstance":3, "memory":1.5}
+                            "bronze":{"fixed":39, "byInstance":1, "memory":0.5},
+                            "silver":{"fixed":79, "byInstance":2, "memory":1},
+                            "gold":{"fixed":119, "byInstance":3, "memory":1.5}
                         }
                     };
 const currencie = "eur";    
@@ -35,12 +35,14 @@ function showPrice(_btnPlan)
 {
     if (!$("#slide-instance").length) return;
 
+    $("#iron-free-note").prop("hidden", $(_btnPlan).attr("id") !== "iron-btn");
     const instances = Number($("#slide-instance").val());
     const memory = Number($("#slide-memory").val());
     const fixedPrice = Number($(_btnPlan).data('price'));
     const instancePrice = Number($(_btnPlan).data('instanceprice'));
     const memoryPrice = Number($(_btnPlan).data('memoryprice'));
-    const total = fixedPrice + instances * (instancePrice + (memory - startingMemory) * memoryPrice * 0.01);
+    const billableInstances = $(_btnPlan).attr("id") === "iron-btn" ? Math.max(0, instances - 5) : instances;
+    const total = fixedPrice + billableInstances * (instancePrice + (memory - startingMemory) * memoryPrice * 0.01);
 
     $("#pricing-value").text(total.toFixed(2));
     $("#pricing-unit").text(instances > 0 ? (total / instances).toFixed(2) : '—');
