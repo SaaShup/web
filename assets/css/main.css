@@ -1448,3 +1448,10 @@ textarea.form-control {
 .nbar .language-menu a,
 .nbar .nav-check,
 .nbar .nav-contact { font-weight: 500; }
+
+/* Dark theme: logo with light "SAASHUP" lettering, and a dark top bar on the login page (11 Dec) */
+.brand-mark .logo-dark { display: none; }
+html[data-theme="dark"] .brand-mark .logo-light { display: none; }
+html[data-theme="dark"] .brand-mark .logo-dark { display: inline-block; }
+html[data-theme="dark"] .login-page .navbar,
+html[data-theme="dark"] .login-page .nbar { background: var(--panel-soft) !important; }
