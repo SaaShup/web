@@ -85,6 +85,7 @@ html[data-theme="dark"] .v4p .cta-band{background:linear-gradient(135deg,#12305a
 .v4p .iron-start .btn{margin-top:10px}
 .v4p .iron-start ul{margin:0}
 .v4p .price-sub{margin:0 0 12px;color:var(--muted);font-size:15px}
+.v4p .iron-free{display:inline-block;color:var(--text);font-size:19px;font-weight:700;margin-bottom:4px}
 .v4p .price-sub b{color:var(--text);font-weight:600}
 .v4p .care-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .v4p .care-grid .pricing-card > button.btn{margin-top:auto}
