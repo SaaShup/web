@@ -105,3 +105,7 @@ html[data-theme="dark"] .v4p .cta-band{background:linear-gradient(135deg,#12305a
 html[data-theme="dark"] .v4p .login-button-github{border-color:rgba(255,255,255,.22)!important}
 @media (max-width:520px){.v4p .login-card{padding:34px 22px!important}}
 
+/* Login buttons: full-colour Google "G" and a little more space between icon and text (11 Dec) */
+.v4p .login-button{display:inline-flex!important;align-items:center;justify-content:center;gap:12px!important}
+.v4p .login-button .g-logo{flex:none}
+.v4p .login-button i{font-size:18px}
