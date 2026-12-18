@@ -106,30 +106,37 @@ navSeleted : 'pricing'
       <h2 id="compare-plan-title">Comparer Iron et les plans d’accompagnement</h2>
     </div>
     <div class="table-responsive">
-      <table class="table table-hover text-center mb-0">
+      <table class="table compare-table mb-0">
         <thead>
           <tr>
             <th scope="col"></th>
-            <th scope="col" class="text-primary">IRON</th>
-            <th scope="col" class="text-primary">BRONZE</th>
-            <th scope="col" class="text-primary">SILVER</th>
-            <th scope="col" class="text-primary">GOLD</th>
+            <th scope="col" class="col-start"><span class="plan-tag">Commencez ici</span><span class="plan-name">Iron</span><span class="plan-price">0&nbsp;€ / mois</span></th>
+            <th scope="col"><span class="plan-name">Bronze</span><span class="plan-price">39&nbsp;€ / mois</span></th>
+            <th scope="col"><span class="plan-name">Silver</span><span class="plan-price">79&nbsp;€ / mois</span></th>
+            <th scope="col"><span class="plan-name">Gold</span><span class="plan-price">119&nbsp;€ / mois</span></th>
           </tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Support 24h/24</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Support 7j/7</th><td></td><td></td><td></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Support SaaS <details class="pricing-help"><summary aria-label="À propos du support SaaS"><i class="fas fa-question-circle" aria-hidden="true"></i></summary><span class="pricing-help-text">Nous accompagnons vos clients par chat.</span></details></th><td></td><td></td><td></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Support applicatif <details class="pricing-help"><summary aria-label="À propos du support applicatif"><i class="fas fa-question-circle" aria-hidden="true"></i></summary><span class="pricing-help-text">Nous pouvons vous aider à adapter votre application pour qu’elle fonctionne sur SaaShup.</span></details></th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Stockage <details class="pricing-help"><summary aria-label="À propos du stockage"><i class="fas fa-question-circle" aria-hidden="true"></i></summary><span class="pricing-help-text">Le stockage correspond au volume de données disponible pour chaque conteneur.</span></details></th><td>1 MB</td><td>25 MB</td><td>50 MB</td><td>100 MB</td></tr>
-          <tr><th scope="row">Moteur dédié <details class="pricing-help"><summary aria-label="À propos du moteur dédié"><i class="fas fa-question-circle" aria-hidden="true"></i></summary><span class="pricing-help-text">Vous disposez d’un PaaShup dédié pour gérer votre infrastructure.</span></details></th><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Prise en charge MCP <details class="pricing-help"><summary aria-label="À propos de MCP"><i class="fas fa-question-circle" aria-hidden="true"></i></summary><span class="pricing-help-text">Connectez un assistant IA comme ChatGPT, Claude ou Codex pour gérer SaaShup.</span></details></th><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Nombre d’images <details class="pricing-help"><summary aria-label="À propos de la taille des images"><i class="fas fa-question-circle" aria-hidden="true"></i></summary><span class="pricing-help-text">Chaque image peut atteindre 1 Go.</span></details></th><td>1</td><td>5</td><td>25</td><td>100</td></tr>
-          <tr><th scope="row">Nombre de conteneurs</th><td>5</td><td>500</td><td>2500</td><td>Illimité</td></tr>
-          <tr><th scope="row">Registre privé <details class="pricing-help"><summary aria-label="À propos du registre privé"><i class="fas fa-question-circle" aria-hidden="true"></i></summary><span class="pricing-help-text">Votre propre dépôt Git et votre registre de conteneurs sont inclus dans SaaShup.</span></details></th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Paiement / Authentification</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Domaine personnalisé</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Conseil</th><td></td><td>30 min</td><td>60 min</td><td>120 min</td></tr>
+          <tr class="compare-group"><th scope="rowgroup" colspan="5">Support</th></tr>
+          <tr><th scope="row">Support 24h/24</th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td></tr>
+          <tr><th scope="row">Support 7j/7</th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td></tr>
+          <tr><th scope="row">Support SaaS<span class="row-hint">Nous accompagnons vos clients par chat.</span></th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td></tr>
+          <tr><th scope="row">Support applicatif<span class="row-hint">Nous pouvons vous aider à adapter votre application pour qu’elle fonctionne sur SaaShup.</span></th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td></tr>
+          <tr><th scope="row">Conseil</th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td>30 min</td><td>60 min</td><td>120 min</td></tr>
+        </tbody>
+        <tbody>
+          <tr class="compare-group"><th scope="rowgroup" colspan="5">Ressources</th></tr>
+          <tr><th scope="row">Stockage<span class="row-hint">Le stockage correspond au volume de données disponible pour chaque conteneur.</span></th><td class="col-start">1 MB</td><td>25 MB</td><td>50 MB</td><td>100 MB</td></tr>
+          <tr><th scope="row">Nombre d’images<span class="row-hint">Chaque image peut atteindre 1 Go.</span></th><td class="col-start">1</td><td>5</td><td>25</td><td>100</td></tr>
+          <tr><th scope="row">Nombre de conteneurs</th><td class="col-start">5</td><td>500</td><td>2500</td><td>Illimité</td></tr>
+        </tbody>
+        <tbody>
+          <tr class="compare-group"><th scope="rowgroup" colspan="5">Fonctionnalités</th></tr>
+          <tr><th scope="row">Moteur dédié<span class="row-hint">Vous disposez d’un PaaShup dédié pour gérer votre infrastructure.</span></th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td></tr>
+          <tr><th scope="row">Prise en charge MCP<span class="row-hint">Connectez un assistant IA comme ChatGPT, Claude ou Codex pour gérer SaaShup.</span></th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td></tr>
+          <tr><th scope="row">Registre privé<span class="row-hint">Votre propre dépôt Git et votre registre de conteneurs sont inclus dans SaaShup.</span></th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td></tr>
+          <tr><th scope="row">Paiement / Authentification</th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td></tr>
+          <tr><th scope="row">Domaine personnalisé</th><td class="col-start"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Non inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Inclus</span></td></tr>
         </tbody>
       </table>
     </div>

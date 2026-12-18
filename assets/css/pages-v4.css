@@ -111,9 +111,19 @@ html[data-theme="dark"] .v4p .login-button-github{border-color:rgba(255,255,255,
 .v4p .login-button .g-logo{flex:none}
 .v4p .login-button i{font-size:18px}
 
-/* Pricing help remains available to keyboard and touch users. */
-.v4p .pricing-help{display:inline-block;position:relative;vertical-align:middle}
-.v4p .pricing-help summary{cursor:pointer;list-style:none;color:var(--acc)}
-.v4p .pricing-help summary::-webkit-details-marker{display:none}
-.v4p .pricing-help summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
-.v4p .pricing-help-text{position:absolute;z-index:5;top:calc(100% + 8px);left:0;width:230px;padding:12px;background:var(--text);color:var(--bg);border-radius:8px;box-shadow:0 10px 24px rgba(0,0,0,.2);font-weight:400;text-align:left}
+/* Comparison table: grouped rows, visible hints, highlighted Iron column (Dec 18) */
+.v4p .compare-table{min-width:680px;font-size:15px}
+.v4p .compare-table > :not(:first-child){border-top:0}
+.v4p .compare-table th,.v4p .compare-table td{padding:14px 12px;vertical-align:middle;border-bottom:1px solid var(--line)}
+.v4p .compare-table td{text-align:center;font-weight:500}
+.v4p .compare-table thead th{text-align:center;padding:16px 12px 14px;color:var(--text)!important;letter-spacing:0;border-bottom:2px solid var(--text)}
+.v4p .compare-table .plan-tag{display:inline-block;margin-bottom:4px;padding:2px 9px;border-radius:999px;background:var(--acc);color:#fff;font:600 11px var(--body)}
+.v4p .compare-table .plan-name{display:block;font:600 16px var(--body);color:var(--text)}
+.v4p .compare-table .plan-price{display:block;margin-top:2px;font:400 13px var(--body);color:var(--muted)}
+.v4p .compare-table tbody th[scope=row]{width:40%;text-align:left;font:500 15px/1.4 var(--body);color:var(--text)}
+.v4p .compare-table .row-hint{display:block;margin-top:3px;font:400 13px/1.4 var(--body);color:var(--muted)}
+.v4p .compare-table .compare-group th{padding:22px 12px 8px;text-align:left;font:600 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.v4p .compare-table .col-start{background:rgba(9,121,230,.06)}
+.v4p .compare-table thead .col-start{border-radius:12px 12px 0 0;background:rgba(9,121,230,.10)}
+.v4p .compare-table .cell-no{color:var(--muted);opacity:.45;font-weight:400}
+.v4p .compare-table .fa-check{color:var(--acc)}
