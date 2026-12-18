@@ -140,7 +140,7 @@ other = "Registrierung"
 
 [help_registry_text]
 
-other = "Sie können nur öffentliche DockerHub-Images verwenden, wenn sie öffentlich sind.<br>Sie können sich auch bei DockerHub anmelden oder eine beliebige authentifizierte unterstützte Registrierung verwenden, wenn sie privat ist."
+other = "Ihr eigenes Git-Repository und Ihre Container-Registry sind in SaaShup enthalten."
 
 [help_engine_title]
 
@@ -148,7 +148,7 @@ other = "Engine"
 
 [help_engine_text]
 
-other = "<p>Die SaaS wird mit einer <a href='https://saashup.com/saas.io'>SaaShup Engine</a> verwaltet.</p>"
+other = "Sie erhalten ein dediziertes PaaShup zur Verwaltung Ihrer Infrastruktur."
 
 [help_app_support_title]
 
@@ -156,7 +156,7 @@ other = "Anwendungsunterstützung"
 
 [help_app_support_text]
 
-other = "<p>Wir können Unterstützung für Ihre Anwendung bieten.</p><p>Unser Support-Team kann auf Anfragen zu Anwendungsproblemen, Anfragen usw. antworten.</p><p>Wir stellen Verfahren, Wissensdatenbanken, FAQs oder Dokumente bereit, und wir bieten Level-1-Support, erstellen Tickets zur Nachverfolgung und eskalieren an Ihre Teams.</p>"
+other = "Wir helfen Ihnen, Ihre Anwendung für SaaShup anzupassen."
 
 [help_saas_support_title]
 
@@ -164,7 +164,7 @@ other = "SaaS-Unterstützung"
 
 [help_saas_support_text]
 
-other = "<p>Wir unterstützen Ihre SaaS vollständig.</p><p>Unser Support-Team kann auf Anfragen zu SaaS-Problemen, Anfragen, Anfragen usw. antworten."
+other = "Wir unterstützen Ihre Kunden per Chat."
 
 [navCheckFit]
 

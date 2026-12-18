@@ -168,7 +168,7 @@ other = "Dépot"
 
 [help_registry_text]
 
-other = "Inscrit en tant que \"public\" Vous ne pouvez utiliser que des images docker publiques de dockerhub <br>Inscrit en tant que \"privé\" vous pouvez utiliser tous les dépots privés ou dockerhubs authentifiés"
+other = "Votre propre dépôt Git et votre registre de conteneurs sont inclus dans SaaShup."
 
 [help_engine_title]
 
@@ -176,7 +176,7 @@ other = "Moteur"
 
 [help_engine_text]
 
-other = "<p>Votre Saas est gèré avec un <a href='https://saashup.com/saas'>engine</a>.</p><p> Vous diposez de votre votre propre moteur et par conséquent l'accès pour gèrer les instances de vos clients.</p>"
+other = "Vous disposez d’un PaaShup dédié pour gérer votre infrastructure."
 
 [help_app_support_title]
 
@@ -184,7 +184,7 @@ other = "Support d'applications"
 
 [help_app_support_text]
 
-other = "<p>Nous pouvons vous fournir le service de support de vos applications.</p><p>Notre équipe pourra répondre à vos client concernant certaines requêtes ou problèmes rencontré sur votre application.</p><p>Fournissez-nous les procédures, les bases de connaissance, les Faqs, et tout autres documents utiles et nous serons en support de niveau 1 auprès de vos clients, crérons des tickets pour le suivi et transmettrons à vos équipes les requêtes non solutionnées.</p>"
+other = "Nous pouvons vous aider à adapter votre application pour qu’elle fonctionne sur SaaShup."
 
 [help_saas_support_title]
 
@@ -192,7 +192,7 @@ other = "Support SaaS"
 
 [help_saas_support_text]
 
-other = "<p>Nous gèrons totalement votre Saas.</p><p>Notre équipe de support peut répondre à vos clients concernant leur expérience avec votre Saas.</p>"
+other = "Nous accompagnons vos clients par chat."
 
 [create_saas_error_title]
 

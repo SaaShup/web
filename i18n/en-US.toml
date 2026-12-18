@@ -140,7 +140,7 @@ other = "Registry"
 
 [help_registry_text]
 
-other = "You can only use dockerhub public images when public.<br>You can use authenticated dockerhub or any authenticated supported registry when private"
+other = "Your own Git repository and container registry are included in SaaShup."
 
 [help_engine_title]
 
@@ -148,7 +148,7 @@ other = "Engine"
 
 [help_engine_text]
 
-other = "<p>The Saas is managed with a <a href='https://saashup.com/saas.io'>saashup engine</a>.</p>"
+other = "You get a dedicated PaaShup to manage your infrastructure."
 
 [help_app_support_title]
 
@@ -156,7 +156,7 @@ other = "App Support"
 
 [help_app_support_text]
 
-other = "<p>We can provide support to your application.</p><p>Our support team can respond to your customer about application issues, queries...</p><p>Provide procedures, knowledge bases, Faqs or any documents and we will provide Level 1 support, create tickets for follow up and escalate to your teams.</p>"
+other = "We can help adapt your application to run on SaaShup."
 
 [help_saas_support_title]
 
@@ -164,7 +164,7 @@ other = "SaaS Support"
 
 [help_saas_support_text]
 
-other = "<p>We fully support your Saas.</p><p>Our support team can respond to your customer about saas issues, queries, requests...</p>"
+other = "We support your customers through chat."
 
 [navCheckFit]
 
