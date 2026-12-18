@@ -170,6 +170,9 @@ other = "<p>Wir unterstützen Ihre SaaS vollständig.</p><p>Unser Support-Team k
 
 other = "Passt Ihre App?"
 
+[navOtherProduct]
+other = "Unser anderes Produkt"
+
 [loginLead]
 other = "Melden Sie sich mit Ihrem Google- oder GitHub-Konto an."
 

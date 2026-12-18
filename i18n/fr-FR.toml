@@ -286,6 +286,9 @@ other = "Oui"
 
 other = "Votre app convient ?"
 
+[navOtherProduct]
+other = "Notre autre produit"
+
 [loginLead]
 other = "Connectez-vous avec votre compte Google ou GitHub."
 
