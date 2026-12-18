@@ -174,28 +174,6 @@ main {
   border-color: var(--primary);
 }
 
-.products-menu .dropdown-menu {
-  min-width: 160px;
-  padding: 8px;
-  background: var(--panel);
-  border-color: var(--border);
-  border-radius: 16px;
-  box-shadow: var(--shadow);
-}
-
-.products-menu .dropdown-item {
-  color: var(--text);
-  border-radius: 10px;
-  font-weight: 800;
-  padding: 10px 12px;
-}
-
-.products-menu .dropdown-item:hover,
-.products-menu .dropdown-item:focus {
-  color: var(--primary);
-  background: var(--button-soft);
-}
-
 .navbar-toggler {
   border-color: var(--border);
   border-radius: 14px;

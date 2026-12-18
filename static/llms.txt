@@ -19,4 +19,4 @@
 ## Other
 
 - [Source code on GitHub](https://github.com/SaaShup)
-- [Paashup](https://paashup.com): our other product
+- [PaaShup](https://paashup.com): our other product
