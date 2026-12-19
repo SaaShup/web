@@ -103,32 +103,40 @@ navSeleted : 'pricing'
   <section class="section">
     <div class="section-heading">
       <p class="eyebrow">Coverage</p>
-      <h2 id="compare-plan-title">Compare Iron and care plans</h2>
+      <h2 id="compare-plan-title">Compare plans</h2>
     </div>
     <div class="table-responsive">
-      <table class="table table-hover text-center mb-0">
+      <table class="table compare-table mb-0">
         <thead>
           <tr>
             <th scope="col"></th>
-            <th scope="col" class="text-primary">IRON</th>
-            <th scope="col" class="text-primary">BRONZE</th>
-            <th scope="col" class="text-primary">SILVER</th>
-            <th scope="col" class="text-primary">GOLD</th>
+            <th scope="col"><span class="plan-name">Iron</span><span class="plan-price">€0 / month</span></th>
+            <th scope="col"><span class="plan-name">Bronze</span><span class="plan-price">€39 / month</span></th>
+            <th scope="col" class="col-pick"><span class="plan-tag">Recommended</span><span class="plan-name">Silver</span><span class="plan-price">€79 / month</span></th>
+            <th scope="col"><span class="plan-name">Gold</span><span class="plan-price">€119 / month</span></th>
           </tr>
         </thead>
         <tbody>
-          <tr><th scope="row">24h Support</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">7 Days support</th><td></td><td></td><td></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">SAAS phone support <a href="#" id="help_saas_support"><i class="fas fa-question-circle"></i></a></th><td></td><td></td><td></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">APP Support <a href="#" id="help_app_support"><i class="fas fa-question-circle"></i></a></th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Storage</th><td>1 GB</td><td>2 GB</td><td>5 GB</td><td>10 GB</td></tr>
-          <tr><th scope="row">Dedicated engine <a href="#" id="help_engine"><i class="fas fa-question-circle"></i></a></th><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Number of images</th><td>1</td><td>5</td><td>25</td><td>100</td></tr>
-          <tr><th scope="row">Number of containers</th><td>Unlimited</td><td>500</td><td>2500</td><td>Unlimited</td></tr>
-          <tr><th scope="row">Private registry <a href="#" id="help_registry"><i class="fas fa-question-circle"></i></a></th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Payment / Auth</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Custom domain</th><td></td><td></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-          <tr><th scope="row">Consulting</th><td></td><td>30 mins</td><td>60 mins</td><td>120 mins</td></tr>
+          <tr class="compare-group"><th scope="rowgroup" colspan="5">Support</th></tr>
+          <tr><th scope="row">24h support</th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td class="col-pick"><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td></tr>
+          <tr><th scope="row">7 Days support</th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td class="col-pick"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td></tr>
+          <tr><th scope="row">SaaS support<span class="row-hint">We support your customers through chat.</span></th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td class="col-pick"><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td></tr>
+          <tr><th scope="row">App support<span class="row-hint">We can help adapt your application to run on SaaShup.</span></th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td class="col-pick"><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td></tr>
+          <tr><th scope="row">Consulting</th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td>30 min</td><td class="col-pick">60 min</td><td>120 min</td></tr>
+        </tbody>
+        <tbody>
+          <tr class="compare-group"><th scope="rowgroup" colspan="5">Resources</th></tr>
+          <tr><th scope="row">Storage<span class="row-hint">Storage is the data volume available to each container.</span></th><td>1 MB</td><td>25 MB</td><td class="col-pick">50 MB</td><td>100 MB</td></tr>
+          <tr><th scope="row">Number of images<span class="row-hint">Each image can be up to 1 GB.</span></th><td>1</td><td>5</td><td class="col-pick">25</td><td>100</td></tr>
+          <tr><th scope="row">Number of containers</th><td>5</td><td>500</td><td class="col-pick">2500</td><td>Unlimited</td></tr>
+        </tbody>
+        <tbody>
+          <tr class="compare-group"><th scope="rowgroup" colspan="5">Features</th></tr>
+          <tr><th scope="row">Dedicated engine<span class="row-hint">You get a dedicated PaaShup to manage your infrastructure.</span></th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td><td class="col-pick"><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td></tr>
+          <tr><th scope="row">MCP support<span class="row-hint">Connect an AI assistant such as ChatGPT, Claude or Codex to manage SaaShup.</span></th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td><td class="col-pick"><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td></tr>
+          <tr><th scope="row">Private registry<span class="row-hint">Your own Git repository and container registry are included in SaaShup.</span></th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td class="col-pick"><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td></tr>
+          <tr><th scope="row">Payment / Auth</th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td class="col-pick"><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td></tr>
+          <tr><th scope="row">Custom domain</th><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td><span class="cell-no" aria-hidden="true">—</span><span class="visually-hidden">Not included</span></td><td class="col-pick"><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td><td><i class="fas fa-check" aria-hidden="true"></i><span class="visually-hidden">Included</span></td></tr>
         </tbody>
       </table>
     </div>
